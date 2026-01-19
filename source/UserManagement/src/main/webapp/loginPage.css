@@ -1,0 +1,103 @@
+@charset "ISO-8859-1";
+body{
+	 min-height: 100vh;
+}
+
+.lpsd{
+    position: relative;
+    margin-left: 283px;
+    margin-top: -35px;
+}
+.modal-dialog {
+    max-width: 50%;
+}
+.login_fields{
+	padding: 0px 10px 25px 10px;
+}
+.login_button{
+	text-align: center;
+}
+.login_button input{
+    margin: 5px auto 5px auto;
+    width: 16%;
+}
+.login_fields input{
+	height: 26px;
+    font-size: 14px;
+}
+.login_fields label{
+	font-size: 16px;
+    font-weight: 600;
+}
+.sign_up{
+	border: 1px solid #fff;
+    background: #093f6e;
+    color: #fff;
+    padding: 2px;
+    box-shadow: 0 10px 10px 0 rgb(84 30 30 / 24%);
+    font-size: 14px;
+    font-weight:600;
+}
+.sign_up:hover{
+	border: 1px solid #093f6e;
+    background: #fff;
+    color: #093f6e;
+}
+.clear_btn{
+	border: 1px solid #fff;
+    background: #093f6e;
+    color: #fff;
+    padding: 2px;
+    box-shadow: 0 10px 10px 0 rgb(84 30 30 / 24%);
+    font-size: 14px;
+    font-weight:600;
+}
+.clear_btn:hover{
+	border: 1px solid #e8eb0d;
+    background: #fff;
+    color: #000;
+}
+.btn_close{
+	border: 1px solid #fff;
+    background: #093f6e;
+    color: #fff;
+    padding: 2px;
+    box-shadow: 0 10px 10px 0 rgb(84 30 30 / 24%);
+    font-size: 14px;
+    font-weight:600;
+}
+.btn_close:hover{
+	border: 1px solid red;
+    background: #fff;
+    color: red;
+}
+.footer_log{
+	position: sticky;
+	top:100%;
+}
+.login_form label{
+	font-size:16px;
+	font-weight: 600;
+}
+.login_form .input_class{
+	width: 300px;
+    height: 35px;
+    border: 2px solid rgb(224, 224, 224);
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    box-shadow: 3px 3px 3px rgb(136 136 136) inset;
+    padding: 5px 15px;
+    color: black;
+    background-color: white;
+    margin-bottom: 5px;
+    width: 100%;
+}
+#btnLog, .log_clear{
+	padding: 0px 20px;
+    height: 28px;
+    line-height: 0px;
+    font-size: 14px;
+    font-weight: 600;
+}
